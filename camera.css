@@ -1,0 +1,64 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.bold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  position: relative;
+  left: 200px;
+}
+.one{
+   margin-left: 5%;
+   margin-top: 10px;
+   margin-bottom: 10px;
+}
+.stars{
+        font-size:25px;
+        padding-left: 20%;
+        display: inline-block;
+        color: gold;
+}
+       
+.two{
+    margin-top: 2%;
+    padding-right: 10%;
+    display: inline-block;
+}
+button{
+    border-radius:5px;
+    width: 150px;
+    height: 45px;
+    color: white;
+}
+.box{
+    text-align: left;
+    padding-left: 49%;
+    max-width: 800px;
+    color: grey;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.five{
+    border-radius: 5px;
+    margin-left: 105px;
+}
+.six{
+    margin-left: 105px;
+    margin-top: 20px;
+}
+.whole{
+   margin-top: 60px;
+}
+img{
+    height: 100px;
+    width: 100px;
+}
+.img{
+    display: grid;
+    grid-template-columns: repeat(4,auto);
+    gap: 20px;
+    justify-content: left;
+    margin-left:150px;
+    margin-bottom: 70px;
+    
